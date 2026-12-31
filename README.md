@@ -21,9 +21,11 @@ python3 tools/make-brand-icons.py   # requires Pillow and read access to the vau
 Nothing is redrawn or re-generated — the artwork is keyed off its background and cleaned of
 the guide's hairlines. Do not hand-edit the PNGs; change the script or the source images instead.
 
-Each app lives in **its own repo** with its own GitHub Pages site, and the hub links to it
+Each web app lives in **its own repo** with its own GitHub Pages site, and the hub links to it
 at `/<repo>/` (e.g. `pulse`, `car-wash`) under the shared custom domain. A link to an app
 whose repo has no Pages site enabled will 404, so add the card only once the app is deployed.
+Native iOS apps (currently `cadence`) have nothing to launch in a browser: their card marks them
+**In Development** and its CTA points at the GitHub repo instead of a `/<repo>/` path.
 
 ## Domain & deployment
 

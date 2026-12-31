@@ -13,7 +13,7 @@
     <meta property="og:image" content="https://changelinglabs.com/icons/lockup.png">
     <meta property="og:type" content="website">
     <!-- Tailwind, compiled to a static stylesheet (rebuild with: npm run build:css) -->
-    <link rel="stylesheet" href="css/styles.css?v=20261109-1">
+    <link rel="stylesheet" href="css/styles.css?v=20261231-1">
     <!-- Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -317,7 +317,48 @@
                 </div>
             </article>
 
-            <!-- Card 6: Personal Calendar -->
+            <!-- Card 6: Cadence -->
+            <article class="project-card group relative bg-white border border-slate-200 hover:border-teal-300 rounded-2xl p-6 transition-all duration-300 flex flex-col justify-between shadow-card hover:shadow-lg"
+                     data-status="in-dev" data-title="cadence ios iphone swiftui swiftdata recurring habits rhythms maintenance reminders local first offline">
+                <div class="space-y-4">
+                    <div class="flex items-center justify-between">
+                        <div class="p-3 rounded-xl bg-teal-50 text-teal-600 border border-teal-100 group-hover:scale-110 transition-transform">
+                            <i data-lucide="repeat" class="w-6 h-6"></i>
+                        </div>
+                        <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-teal-50 border border-teal-200 text-teal-700 text-[11px] font-semibold">
+                            <span class="w-1.5 h-1.5 rounded-full bg-teal-500"></span>
+                            In Development
+                        </span>
+                    </div>
+
+                    <div>
+                        <h3 class="text-xl font-bold text-slate-900 group-hover:text-teal-600 transition-colors">
+                            Cadence
+                        </h3>
+                        <p class="text-xs text-slate-400 mt-0.5">iOS App · SwiftUI + SwiftData</p>
+                    </div>
+
+                    <p class="text-slate-500 text-sm leading-relaxed">
+                        Keeping up with life's rhythms — haircuts, family calls, car maintenance. See what's due, overdue or slipping, with everything stored on your device.
+                    </p>
+
+                    <div class="flex flex-wrap gap-1.5 pt-2">
+                        <span class="px-2.5 py-0.5 rounded-md bg-slate-100 text-slate-600 text-[11px] font-medium border border-slate-200">iOS</span>
+                        <span class="px-2.5 py-0.5 rounded-md bg-slate-100 text-slate-600 text-[11px] font-medium border border-slate-200">SwiftUI</span>
+                        <span class="px-2.5 py-0.5 rounded-md bg-slate-100 text-slate-600 text-[11px] font-medium border border-slate-200">Local-First</span>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-3 pt-6 mt-6 border-t border-slate-200">
+                    <a href="https://github.com/Changeling-Labs/cadence" target="_blank" rel="noopener noreferrer"
+                       class="flex-1 py-2.5 px-4 rounded-xl bg-teal-600 hover:bg-teal-700 text-white font-semibold text-xs transition-colors flex items-center justify-center gap-2 shadow-sm">
+                        <span>View on GitHub</span>
+                        <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                    </a>
+                </div>
+            </article>
+
+            <!-- Card 7: Personal Calendar -->
             <article class="project-card group relative bg-white border border-slate-200 rounded-2xl p-6 transition-all duration-300 flex flex-col justify-between shadow-card"
                      data-status="in-dev" data-title="personal calendar scheduling event management dashboard">
                 <div class="space-y-4">

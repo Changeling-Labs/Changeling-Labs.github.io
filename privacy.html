@@ -4,11 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Privacy Policy | Changeling Labs</title>
-    <meta name="description" content="Privacy policy for changelinglabs.com and the apps hosted under it: no accounts, no cookies, cookieless aggregate analytics, and data stays in your browser except for the shared state you explicitly opt into (Pulse cloud sync, About Time outings and Done game rooms).">
+    <meta name="description" content="Privacy policy for changelinglabs.com, the web apps hosted under it and the Cadence iOS app: no accounts, no cookies, cookieless aggregate analytics, and data stays on your device except for the shared state you explicitly opt into (Pulse cloud sync, About Time outings and Done game rooms).">
     <link rel="icon" type="image/png" href="icons/icon-192.png">
     <link rel="apple-touch-icon" href="icons/icon-192.png">
     <!-- Tailwind, compiled to a static stylesheet (rebuild with: npm run build:css) -->
-    <link rel="stylesheet" href="css/styles.css?v=20261109-1">
+    <link rel="stylesheet" href="css/styles.css?v=20261231-1">
     <!-- Google Font Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -57,7 +57,8 @@
             <h3 class="text-xs font-semibold uppercase tracking-widest text-brand-500 mb-3">The short version</h3>
             <ul class="space-y-2 text-sm text-slate-700 leading-relaxed">
                 <li>&mdash; No accounts, no advertising, and no cookies.</li>
-                <li>&mdash; Apps keep your data in your own browser. The only exceptions are the three you explicitly opt into: Pulse cloud sync, About Time outings and Done game rooms.</li>
+                <li>&mdash; Apps keep your data in your own browser, and Cadence keeps it on your iPhone. The only data shared with others is the three things you explicitly opt into: Pulse cloud sync, About Time outings and Done game rooms.</li>
+                <li>&mdash; Cadence is a native iOS app: its list, completions and notes stay on your iPhone, and it makes no network requests.</li>
                 <li>&mdash; Pulse sync is opt-in, uses a passwordless email sign-in, and stores only your own records.</li>
                 <li>&mdash; About Time has no sign-in: it shares only the display name, battery level and &ldquo;ready&rdquo; state you enter for an outing, plus a push subscription if you turn alerts on.</li>
                 <li>&mdash; Done has no sign-in: it shares only the display name, emoji, round number and &ldquo;done&rdquo; state you enter for a game room, plus a push subscription if you turn alerts on.</li>
@@ -76,8 +77,9 @@
                     Bible Tracker (<span class="text-slate-700">/bible-tracker/</span>), About Time
                     (<span class="text-slate-700">/about-time/</span>), Done
                     (<span class="text-slate-700">/done/</span>) and the Car Wash demo
-                    (<span class="text-slate-700">/car-wash/</span>). Each one is open source in its own public
-                    repository, so every claim below can be checked against the code rather than taken on trust.
+                    (<span class="text-slate-700">/car-wash/</span>) and Cadence, a native iOS app you build from its own
+                    repository. Each one is open source in its own public repository, so every claim below can be
+                    checked against the code rather than taken on trust.
                 </p>
             </section>
 
@@ -88,9 +90,10 @@
                     The hub page stores <span class="text-slate-800">nothing</span>: no cookies, no identifiers, no
                     local storage &mdash; it is static HTML and CSS. The applications that hold progress keep it in
                     your browser's own storage, which never leaves your device and is not visible to this site or to
-                    anyone else. The exceptions are features you choose to use: Pulse cloud sync, About Time and Done,
-                    whose whole purpose is to share a small amount of state with the other people in your outing or
-                    game room. The only measurement request is the aggregate pageview described below; it never sees
+                    anyone else; Cadence, being a native iOS app, keeps its data in an on-device SwiftData store
+                    instead, outside the browser. The exceptions are features you choose to use: Pulse cloud sync,
+                    About Time and Done, whose whole purpose is to share a small amount of state with the other
+                    people in your outing or game room. The only measurement request is the aggregate pageview described below; it never sees
                     your app data.
                 </p>
 
@@ -129,6 +132,11 @@
                                 <td class="px-5 py-3">Demonstration member records (synthetic, not real people)</td>
                                 <td class="px-5 py-3">IndexedDB</td>
                             </tr>
+                            <tr>
+                                <td class="px-5 py-3 text-slate-800 font-medium">Cadence (iOS)</td>
+                                <td class="px-5 py-3">Items, cadences, importance, completion history and notes</td>
+                                <td class="px-5 py-3">On-device SwiftData store inside the app; nothing leaves your iPhone</td>
+                            </tr>
                         </tbody>
                     </table>
                 </div>
@@ -141,7 +149,9 @@
                     local file, a local server, or the published site) has its own separate store, and those stores do
                     not merge automatically. The opt-in exceptions are Pulse cloud sync (signing in on two devices
                     shares one history), About Time (everyone who joins the same outing code sees the same state) and
-                    Done (everyone in the same game room sees the round and who is done).
+                    Done (everyone in the same game room sees the round and who is done). Cadence is not a web app:
+                    you install it from its source, it keeps its SwiftData store inside the app on your iPhone, and
+                    it makes no network requests.
                 </p>
             </section>
 
