@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Why our apps don't have accounts — Changeling Labs</title>
+    <meta name="description" content="No sign-up, no password, no cloud required. What local-first software means in practice — and the honest trade-offs.">
+    <meta name="theme-color" content="#0056D2">
+    <link rel="icon" type="image/png" href="/icons/icon-192.png">
+    <link rel="apple-touch-icon" href="/icons/icon-192.png">
+    <meta property="og:title" content="Why our apps don't have accounts">
+    <meta property="og:description" content="No sign-up, no password, no cloud required. What local-first software means in practice — and the honest trade-offs.">
+    <meta property="og:image" content="https://changelinglabs.com/icons/lockup.png">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://changelinglabs.com/blog/no-accounts.html">
+    <link rel="canonical" href="https://changelinglabs.com/blog/no-accounts.html">
+    <link rel="alternate" type="application/rss+xml" title="Changeling Labs blog" href="https://changelinglabs.com/feed.xml">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "Why our apps don't have accounts",
+      "description": "No sign-up, no password, no cloud required. What local-first software means in practice — and the honest trade-offs.",
+      "datePublished": "2026-12-31",
+      "dateModified": "2026-12-31",
+      "mainEntityOfPage": "https://changelinglabs.com/blog/no-accounts.html",
+      "url": "https://changelinglabs.com/blog/no-accounts.html",
+      "inLanguage": "en",
+      "author": { "@type": "Organization", "name": "Changeling Labs", "url": "https://changelinglabs.com/" },
+      "publisher": { "@type": "Organization", "name": "Changeling Labs", "url": "https://changelinglabs.com/", "logo": { "@type": "ImageObject", "url": "https://changelinglabs.com/icons/icon-512.png" } }
+    }
+    </script>
+    <link rel="stylesheet" href="/css/styles.css?v=20261231-3">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-[#F8FAFC] text-slate-900 min-h-screen flex flex-col relative overflow-x-hidden bg-grid antialiased">
+    <div class="fixed top-[-140px] left-1/2 -translate-x-1/2 w-[900px] h-[400px] brand-glow pointer-events-none rounded-full"></div>
+
+    <header class="w-full border-b border-slate-200/80 bg-white/80 backdrop-blur-md sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex items-center justify-between">
+            <a href="/" class="flex items-center gap-3 group">
+                <img src="/icons/chrysalis-mark.png" alt="Changeling Labs" width="46" height="40" class="w-11 h-10 object-contain group-hover:scale-105 transition-transform duration-200">
+                <div>
+                    <h1 class="text-base leading-tight font-extrabold tracking-tight text-slate-900">
+                        Changeling <span class="font-semibold text-slate-500">Labs</span>
+                    </h1>
+                    <p class="text-[11px] text-slate-400 tracking-wide">changelinglabs.com</p>
+                </div>
+            </a>
+            <div class="flex items-center gap-4">
+                <a href="/blog/" class="text-xs font-semibold text-slate-600 hover:text-slate-900 transition-colors">Blog</a>
+                <a href="https://github.com/edmundashdown" target="_blank" rel="noopener noreferrer"
+                   class="flex items-center gap-2 px-4 py-2 rounded-xl bg-slate-900 border border-slate-800 text-white hover:bg-slate-800 transition-colors text-xs font-semibold">
+                    <svg class="w-4 h-4" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+                    <span>GitHub</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-1 max-w-2xl w-full mx-auto px-4 sm:px-6 py-12 z-10">
+        <a href="/blog/" class="inline-flex items-center gap-1 text-xs font-semibold text-slate-500 hover:text-slate-900 transition-colors">
+            <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i> All posts
+        </a>
+        <article class="mt-6">
+            <time datetime="2026-12-31" class="text-[11px] font-semibold tracking-wide text-brand-600">31 December 2026</time>
+            <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 leading-[1.1]">Why our apps don't have accounts</h2>
+            <div class="blog-prose mt-8">
+                <p>Open any Changeling Labs app and you won't find a sign-up screen. There's no email field, no password to remember, no "Continue with Google". You follow the link and you're using it. That's deliberate, and this post is about what it means in practice — including what you give up.</p>
+
+                <h2>Where your data actually lives</h2>
+                <p>Everything you enter lives on your own device. In the browser apps that's the browser's own storage (a small built-in database called IndexedDB, plus localStorage for settings); in Cadence, the iPhone app, it's a database inside the app's private storage on the phone.</p>
+                <p>The easiest way to picture it is a paper notebook on your desk versus a form kept at a company's headquarters. Most apps that ask you to "create an account" are the second kind: the real copy lives on their server, and your phone is only a window onto it. Ours are the first kind: the copy on your device is the real one, and nobody else has it.</p>
+
+                <h2>Why we build them this way</h2>
+                <ul>
+                    <li><strong>Nothing to lose in a breach.</strong> There is no database of users to leak.</li>
+                    <li><strong>Nothing to cancel.</strong> No account means no subscription to bill.</li>
+                    <li><strong>It works when the signal doesn't.</strong> On a plane, in a basement, at a campsite — the app opens because the whole thing is already on your device.</li>
+                    <li><strong>It's fast.</strong> No round trip to a server before the screen fills.</li>
+                </ul>
+                <p>We do count page views, using a small cookieless tool called <a href="https://www.goatcounter.com/">GoatCounter</a>. It records "someone loaded this page today" — no profiles, no cross-site tracking, nothing that follows you around. On the browser apps that count only runs on changelinglabs.com.</p>
+
+                <h2>The honest trade-offs</h2>
+                <p>Local-first has costs, and pretending otherwise would be dishonest.</p>
+                <ul>
+                    <li><strong>Your data doesn't follow you for free.</strong> If you lose your phone or clear your browser's site data, the app can't fetch your history back, because we never had it. So every app gives you a way to take a copy out: <a href="/pulse/about.html">Pulse</a> exports JSON, CSV and Markdown; <a href="/bible-tracker/about.html">Bible Tracker</a> exports and imports its progress as JSON.</li>
+                    <li><strong>Sync is a feature you switch on, not a thing that happens to you.</strong> Pulse and Bible Tracker both offer optional cloud sync: you sign in with an email code and your data is mirrored between devices through Supabase. It stays off until you turn it on, and you can export a copy before you do.</li>
+                    <li><strong>Some things are simply shared.</strong> <a href="/about-time/about.html">About Time</a> and <a href="/done/about.html">Done</a> pass messages through a small server so a room full of people sees the same thing — but there are no profiles, and a room exists only for the group holding the six-character code.</li>
+                </ul>
+
+                <h2>What we're not saying</h2>
+                <p>We're not against accounts everywhere. We're against needing one to log a workout or to tick off the chapter you read this morning. A sign-up screen is friction, plus a promise to keep your data safe forever; most of the time the generous version of both is to not collect the data in the first place.</p>
+                <p>The apps are free, open source (MIT), and small enough to read. If you want to check any of our claims, the code is on <a href="https://github.com/Changeling-Labs">GitHub</a> — start with <a href="https://github.com/Changeling-Labs/pulse">Pulse</a>, which has the most of it.</p>
+            </div>
+        </article>
+
+        <div class="mt-12 pt-6 border-t border-slate-200 text-xs text-slate-500">
+            <p>Changeling Labs builds free, open-source, local-first apps. Try
+                <a href="/pulse/" class="text-brand-600 hover:text-brand-700 underline underline-offset-2">Pulse</a>,
+                <a href="/bible-tracker/" class="text-brand-600 hover:text-brand-700 underline underline-offset-2">Bible Tracker</a>,
+                <a href="/about-time/" class="text-brand-600 hover:text-brand-700 underline underline-offset-2">About Time</a>,
+                <a href="/done/" class="text-brand-600 hover:text-brand-700 underline underline-offset-2">Done</a>,
+                <a href="/car-wash/" class="text-brand-600 hover:text-brand-700 underline underline-offset-2">Car Wash</a> or
+                <a href="/cadence/" class="text-brand-600 hover:text-brand-700 underline underline-offset-2">Cadence</a>.</p>
+        </div>
+    </main>
+
+    <footer class="w-full border-t border-slate-200 bg-white py-8 mt-4 z-10">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+            <div class="flex items-center gap-2">
+                <img src="/icons/chrysalis-mark.png" alt="" width="18" height="16" class="w-4 h-4 object-contain opacity-70" aria-hidden="true">
+                <span>&copy; <span id="year"></span> Changeling Labs. Hosted on GitHub Pages.</span>
+            </div>
+            <div class="flex items-center gap-4">
+                <a href="/" class="hover:text-slate-900 transition-colors">Apps</a>
+                <span>&bull;</span>
+                <a href="/privacy.html" class="hover:text-slate-900 transition-colors">Privacy</a>
+                <span>&bull;</span>
+                <a href="/feed.xml" class="hover:text-slate-900 transition-colors">RSS</a>
+                <span>&bull;</span>
+                <a href="https://github.com/edmundashdown" target="_blank" class="hover:text-slate-900 transition-colors">GitHub</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>lucide.createIcons(); document.getElementById('year').textContent = new Date().getFullYear();</script>
+    <script>
+        // Cookieless, aggregate analytics on the production domain only.
+        (function () {
+            var host = location.hostname;
+            if (host !== 'changelinglabs.com' && host !== 'www.changelinglabs.com') return;
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://gc.zgo.at/count.js';
+            s.setAttribute('data-goatcounter', 'https://changelinglabs.goatcounter.com/count');
+            s.setAttribute('data-goatcounter-settings', '{"allow_local":false}');
+            document.head.appendChild(s);
+        })();
+    </script>
+</body>
+</html>

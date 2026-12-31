@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Notes from the lab — Changeling Labs</title>
+    <link>https://changelinglabs.com/blog/</link>
+    <atom:link href="https://changelinglabs.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Occasional writing from Changeling Labs about the apps, local-first software, and building in the open.</description>
+    <language>en</language>
+    <lastBuildDate>Thu, 31 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Why our apps don't have accounts</title>
+      <link>https://changelinglabs.com/blog/no-accounts.html</link>
+      <guid isPermaLink="true">https://changelinglabs.com/blog/no-accounts.html</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate>
+      <description>No sign-up, no password, no cloud required. What local-first software means in practice — and the honest trade-offs.</description>
+    </item>
+  </channel>
+</rss>

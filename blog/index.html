@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notes from the lab — Changeling Labs blog</title>
+    <meta name="description" content="Occasional writing from Changeling Labs about the apps, local-first software, and building in the open.">
+    <meta name="theme-color" content="#0056D2">
+    <link rel="icon" type="image/png" href="/icons/icon-192.png">
+    <link rel="apple-touch-icon" href="/icons/icon-192.png">
+    <meta property="og:title" content="Notes from the lab — Changeling Labs blog">
+    <meta property="og:description" content="Occasional writing from Changeling Labs about the apps, local-first software, and building in the open.">
+    <meta property="og:image" content="https://changelinglabs.com/icons/lockup.png">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://changelinglabs.com/blog/">
+    <link rel="canonical" href="https://changelinglabs.com/blog/">
+    <link rel="alternate" type="application/rss+xml" title="Changeling Labs blog" href="https://changelinglabs.com/feed.xml">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Blog",
+      "name": "Notes from the lab",
+      "url": "https://changelinglabs.com/blog/",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Changeling Labs",
+        "url": "https://changelinglabs.com/"
+      }
+    }
+    </script>
+    <link rel="stylesheet" href="/css/styles.css?v=20261231-3">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-[#F8FAFC] text-slate-900 min-h-screen flex flex-col relative overflow-x-hidden bg-grid antialiased">
+    <div class="fixed top-[-140px] left-1/2 -translate-x-1/2 w-[900px] h-[400px] brand-glow pointer-events-none rounded-full"></div>
+
+    <header class="w-full border-b border-slate-200/80 bg-white/80 backdrop-blur-md sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex items-center justify-between">
+            <a href="/" class="flex items-center gap-3 group">
+                <img src="/icons/chrysalis-mark.png" alt="Changeling Labs" width="46" height="40" class="w-11 h-10 object-contain group-hover:scale-105 transition-transform duration-200">
+                <div>
+                    <h1 class="text-base leading-tight font-extrabold tracking-tight text-slate-900">
+                        Changeling <span class="font-semibold text-slate-500">Labs</span>
+                    </h1>
+                    <p class="text-[11px] text-slate-400 tracking-wide">changelinglabs.com</p>
+                </div>
+            </a>
+            <div class="flex items-center gap-4">
+                <a href="/blog/" aria-current="page" class="text-xs font-semibold text-slate-900">Blog</a>
+                <a href="https://github.com/edmundashdown" target="_blank" rel="noopener noreferrer"
+                   class="flex items-center gap-2 px-4 py-2 rounded-xl bg-slate-900 border border-slate-800 text-white hover:bg-slate-800 transition-colors text-xs font-semibold">
+                    <svg class="w-4 h-4" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+                    <span>GitHub</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-1 max-w-3xl w-full mx-auto px-4 sm:px-6 py-12 z-10">
+        <h2 class="text-4xl sm:text-5xl font-extrabold tracking-tight text-slate-900 leading-[1.05]">Notes from the lab</h2>
+        <p class="mt-4 text-slate-500 text-base leading-relaxed">
+            Occasional writing about the apps, local-first software, and building in the open.
+            <a href="/feed.xml" class="text-brand-600 hover:text-brand-700 underline underline-offset-2">RSS</a>.
+        </p>
+
+        <ul class="mt-10 space-y-6">
+            <li class="bg-white border border-slate-200 rounded-2xl p-6 shadow-card hover:border-brand-400 transition-colors">
+                <time datetime="2026-12-31" class="text-[11px] font-semibold tracking-wide text-brand-600">31 December 2026</time>
+                <h3 class="mt-1 text-xl font-bold text-slate-900">
+                    <a href="/blog/no-accounts.html" class="hover:text-brand-600 transition-colors">Why our apps don't have accounts</a>
+                </h3>
+                <p class="mt-2 text-sm text-slate-500 leading-relaxed">
+                    No sign-up, no password, no cloud required. What "local-first" means in practice — and the honest trade-offs.
+                </p>
+                <a href="/blog/no-accounts.html" class="mt-3 inline-flex items-center gap-1 text-xs font-semibold text-brand-600 hover:text-brand-700">
+                    Read the post <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                </a>
+            </li>
+        </ul>
+    </main>
+
+    <footer class="w-full border-t border-slate-200 bg-white py-8 mt-4 z-10">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+            <div class="flex items-center gap-2">
+                <img src="/icons/chrysalis-mark.png" alt="" width="18" height="16" class="w-4 h-4 object-contain opacity-70" aria-hidden="true">
+                <span>&copy; <span id="year"></span> Changeling Labs. Hosted on GitHub Pages.</span>
+            </div>
+            <div class="flex items-center gap-4">
+                <a href="/" class="hover:text-slate-900 transition-colors">Apps</a>
+                <span>&bull;</span>
+                <a href="/privacy.html" class="hover:text-slate-900 transition-colors">Privacy</a>
+                <span>&bull;</span>
+                <a href="/feed.xml" class="hover:text-slate-900 transition-colors">RSS</a>
+                <span>&bull;</span>
+                <a href="https://github.com/edmundashdown" target="_blank" class="hover:text-slate-900 transition-colors">GitHub</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>lucide.createIcons(); document.getElementById('year').textContent = new Date().getFullYear();</script>
+    <script>
+        // Cookieless, aggregate analytics on the production domain only.
+        (function () {
+            var host = location.hostname;
+            if (host !== 'changelinglabs.com' && host !== 'www.changelinglabs.com') return;
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://gc.zgo.at/count.js';
+            s.setAttribute('data-goatcounter', 'https://changelinglabs.goatcounter.com/count');
+            s.setAttribute('data-goatcounter-settings', '{"allow_local":false}');
+            document.head.appendChild(s);
+        })();
+    </script>
+</body>
+</html>
