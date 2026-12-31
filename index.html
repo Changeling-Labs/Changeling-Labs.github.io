@@ -12,6 +12,99 @@
     <meta property="og:description" content="Free, open-source, local-first apps — no accounts, no subscriptions, no personal tracking.">
     <meta property="og:image" content="https://changelinglabs.com/icons/lockup.png">
     <meta property="og:type" content="website">
+    <meta property="og:url" content="https://changelinglabs.com/">
+    <link rel="canonical" href="https://changelinglabs.com/">
+    <!-- Structured data: the lab, the site, and each shipped app. -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://changelinglabs.com/#org",
+          "name": "Changeling Labs",
+          "url": "https://changelinglabs.com/",
+          "logo": "https://changelinglabs.com/icons/icon-512.png",
+          "description": "Changeling Labs builds free, open-source, local-first apps — no accounts, no subscriptions, no personal tracking.",
+          "sameAs": ["https://github.com/Changeling-Labs"]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://changelinglabs.com/#website",
+          "url": "https://changelinglabs.com/",
+          "name": "Changeling Labs",
+          "publisher": { "@id": "https://changelinglabs.com/#org" }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Pulse",
+          "url": "https://changelinglabs.com/pulse/",
+          "description": "Free strength and movement log that works offline: a ten-minute daily session, a one-tap food check-in and a recovery check-in. No account, no subscription, your data stays on your device.",
+          "applicationCategory": "HealthApplication",
+          "operatingSystem": "Web (installable PWA)",
+          "isAccessibleForFree": true,
+          "license": "https://opensource.org/license/mit",
+          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+          "publisher": { "@id": "https://changelinglabs.com/#org" }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Bible Tracker",
+          "url": "https://changelinglabs.com/bible-tracker/",
+          "description": "Read-through-the-Bible progress tracker with per-book chapter grids, streaks, a finish-by-date plan and offline support.",
+          "applicationCategory": "EducationalApplication",
+          "operatingSystem": "Web (installable PWA)",
+          "isAccessibleForFree": true,
+          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+          "publisher": { "@id": "https://changelinglabs.com/#org" }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "About Time",
+          "url": "https://changelinglabs.com/about-time/",
+          "description": "A quiet way for a family to share how much social battery is left — and say when they're ready to go. One code, five taps, no group-chat debate.",
+          "applicationCategory": "LifestyleApplication",
+          "operatingSystem": "Web (installable PWA)",
+          "isAccessibleForFree": true,
+          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+          "publisher": { "@id": "https://changelinglabs.com/#org" }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Done",
+          "url": "https://changelinglabs.com/done/",
+          "description": "A turn tracker for board game night. Everyone taps done when their turn is over; when the last player taps, every phone chimes and the next round starts on its own.",
+          "applicationCategory": "EntertainmentApplication",
+          "operatingSystem": "Web (installable PWA)",
+          "isAccessibleForFree": true,
+          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+          "publisher": { "@id": "https://changelinglabs.com/#org" }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Car Wash",
+          "url": "https://changelinglabs.com/car-wash/",
+          "description": "White-label membership manager for a car wash — check members in by name, phone or plate, manage plans and status, export the book.",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "Web",
+          "isAccessibleForFree": true,
+          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+          "publisher": { "@id": "https://changelinglabs.com/#org" }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Cadence",
+          "url": "https://github.com/Changeling-Labs/cadence",
+          "description": "A local-first iOS app for keeping up with the rhythms of everyday life — haircuts, family calls, car maintenance. No account, no network, no tracking.",
+          "applicationCategory": "ProductivityApplication",
+          "operatingSystem": "iOS 18+",
+          "isAccessibleForFree": true,
+          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+          "publisher": { "@id": "https://changelinglabs.com/#org" }
+        }
+      ]
+    }
+    </script>
     <!-- Tailwind, compiled to a static stylesheet (rebuild with: npm run build:css) -->
     <link rel="stylesheet" href="css/styles.css?v=20261231-1">
     <!-- Inter -->
