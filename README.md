@@ -67,8 +67,8 @@ stylesheet can survive a push and render new markup with old styles. The link ta
 and browsers with the old file fetch the new one immediately.
 
 Source of truth for the stylesheet is `src/input.css` plus the theme in
-`tailwind.config.js` (the `brand` ramp is Electric Deep Blue). Tailwind scans `./index.html`
-and `./privacy.html` for class names (the `content` array).
+`tailwind.config.js` (the `brand` ramp is Electric Deep Blue). Tailwind scans `./index.html`,
+`./privacy.html` and `./blog/**/*.html` for class names (the `content` array).
 
 ## Adding an app card
 

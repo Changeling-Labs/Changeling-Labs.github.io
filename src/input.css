@@ -37,6 +37,14 @@ body {
   display: none;
 }
 
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 300 800;
+  font-display: swap;
+  src: url('/fonts/inter-latin-var.woff2') format('woff2');
+}
+
 /*
  * Blog posts: plain prose inside a Tailwind page. Kept here so every post
  * gets the same typography without a plugin.

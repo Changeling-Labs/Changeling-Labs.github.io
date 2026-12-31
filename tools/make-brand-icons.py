@@ -25,7 +25,7 @@ from pathlib import Path
 from PIL import Image, ImageFilter
 
 VAULT = Path(
-    "/Users/edmundashdown/Library/CloudStorage/OneDrive-Personal/Documents/Obsidian Vault"
+    "/Users/edmundashdown/Documents/Obsidian Vault"
 )
 SPEC_SHEET = VAULT / "Pasted image 20261105180143.png"   # mark on checkerboard
 STYLE_GUIDE = VAULT / "Pasted image 20261105172334.png"  # lockup on white
@@ -109,11 +109,11 @@ def drop_residue(im, min_sat=70):
 
 mark = drop_residue(mark).crop(mark.getbbox())
 
-# Web header/footer mark (2x for a 46px slot).
-hw = 256
-mark.resize((hw, round(hw * mark.height / mark.width)), Image.LANCZOS).save(
-    OUT / "chrysalis-mark.png", optimize=True
-)
+# Web header/footer mark: 256 for the 4x master, 96 for the 44px header image.
+for hw, name in ((256, "chrysalis-mark.png"), (96, "chrysalis-mark-96.png")):
+    mark.resize((hw, round(hw * mark.height / mark.width)), Image.LANCZOS).save(
+        OUT / name, optimize=True
+    )
 
 
 def icon(size):
@@ -155,5 +155,5 @@ lock = lock.crop(
 )
 lock.save(OUT / "lockup.png", optimize=True)
 
-for f in ("chrysalis-mark.png", "icon-512.png", "icon-192.png", "lockup.png"):
+for f in ("chrysalis-mark.png", "chrysalis-mark-96.png", "icon-512.png", "icon-192.png", "lockup.png"):
     print(f"{f:22} {os.path.getsize(OUT / f) // 1024:>4} KB  {Image.open(OUT / f).size}")
